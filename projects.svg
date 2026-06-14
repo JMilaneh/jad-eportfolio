@@ -1,0 +1,21 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="url(#g)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <circle cx="980" cy="160" r="170" fill="rgba(255,255,255,0.10)"/>
+  <circle cx="160" cy="650" r="220" fill="rgba(255,255,255,0.08)"/>
+  <path d="M120 520 C260 260, 420 250, 565 420 S850 610, 1080 230" stroke="rgba(255,255,255,0.35)" stroke-width="9" fill="none"/>
+  <text x="85" y="120" font-family="Arial" font-size="34" fill="rgba(255,255,255,0.70)">Mathematics Education</text>
+  <text x="85" y="350" font-family="Arial" font-size="76" font-weight="700" fill="white">Projects &amp; Activities</text>
+  <text x="90" y="420" font-family="Arial" font-size="32" fill="rgba(255,255,255,0.86)">Mathematics resources and classroom practice</text>
+  <text x="90" y="610" font-family="Arial" font-size="52" font-weight="700" fill="rgba(255,255,255,0.55)">learn • apply • reflect</text>
+</svg>
